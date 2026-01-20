@@ -1,0 +1,16 @@
+# Brewfile for macOS keyboard setup
+# Install with: brew bundle --file=./mods/Brewfile
+
+# Tap for Powerlevel10k
+tap "romkatv/powerlevel10k"
+
+# Command line tools
+brew "asitop"
+brew "btop"
+brew "cmake"
+brew "ripgrep"
+
+# Zsh plugins
+brew "powerlevel10k"
+brew "zsh-autocomplete"
+brew "zsh-autosuggestions"
